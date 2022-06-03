@@ -1,3 +1,6 @@
+INTERGANTES:
+- KEVIN BUSTAMANTE
+- BYRON CASTILLO
 # ***1.	CLASES EN PYTHON:***
 
 Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.Hay que recalcar que se encuentra en uno de los más básicos para la creación de clases, se utiliza para crear una plantilla donde dentro de esta clase se creerán los objetos, definen sus características y a su vez es donde se encontrará la información que tendrá el objeto que se ha creado.
