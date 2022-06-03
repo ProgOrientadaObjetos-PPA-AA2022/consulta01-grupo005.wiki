@@ -1,10 +1,6 @@
 # **1.	CLASES EN PYTHON:**
 
-Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.
-
->Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.
-
-Hay que recalcar que se encuentra en uno de los más básicos para la creación de clases, se utiliza para crear una plantilla donde dentro de esta clase se creerán los objetos, definen sus características y a su vez es donde se encontrará la información que tendrá el objeto que se ha creado.
+Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.Hay que recalcar que se encuentra en uno de los más básicos para la creación de clases, se utiliza para crear una plantilla donde dentro de esta clase se creerán los objetos, definen sus características y a su vez es donde se encontrará la información que tendrá el objeto que se ha creado.
 
 En una clase contiene datos y funcionalidades, cuando se define una clase se ingresa a su vez tipos de datos como: int, float,str (String), list (listas),tuple (colección de datos); que nos permite crear estructuras de datos más complejas a su vez de tal manera que sea más ordenado a la hora de hacer varios procesos en un mismo programa.
 
@@ -16,7 +12,7 @@ Si se desea instanciar una clase no se hace el uso de “new” como normalmente
 
 **1.1.	¿Cómo crear una clase en Python?**
 
-     Con la información anteriormente mencionado sobre el concepto de una clase se entiende la mayor parte de cómo crear una clase, pero a continuación se mostrará una pequeña explicación de su creación:
+Con la información anteriormente mencionado sobre el concepto de una clase se entiende la mayor parte de cómo crear una clase, pero a continuación se mostrará una pequeña explicación de su creación:
 
 *) Para generar una clase se hace uso de la palabra “class” que es distinguida en este lenguaje de programación.
 *) Seguido de la palabra “class” se ingresa el nombre de la clase que el usuario desea, tomando en cuenta que la primera letra del nombre que desea escribir va en mayúscula y lo demás en minúscula 
@@ -26,33 +22,33 @@ Si se desea instanciar una clase no se hace el uso de “new” como normalmente
 
 
 **1.2.	Métodos de clase**
-     Son aquellos que están relacionados de manera directa con los atributos definidos por el usuario, en el lenguaje de programación Python nos permite en ciertos casos el uso de métodos que trabajen con elementos de una clase del cual el objeto es escrito.
-     Para comenzar a definir un método de clase se hace el uso del @classmethod y por entendimiento se utiliza el prefijo “cls” para referirse a los atributos de clase como un argumento inicial en lugar de “self”
+Son aquellos que están relacionados de manera directa con los atributos definidos por el usuario, en el lenguaje de programación Python nos permite en ciertos casos el uso de métodos que trabajen con elementos de una clase del cual el objeto es escrito.
+Para comenzar a definir un método de clase se hace el uso del @classmethod y por entendimiento se utiliza el prefijo “cls” para referirse a los atributos de clase como un argumento inicial en lugar de “self”
 
  
 ![image](https://user-images.githubusercontent.com/92802841/171765858-bf6cb50b-dc11-4fb6-a684-69eb27fbe0f5.png)
 
 
 **1.3.	Métodos estáticos**
-     Son aquellos que hacen referencia a los métodos e instancias de una clase, hacen el uso del decorador @staticmethod y la diferencia de este método es que no hace uso de ningún argumento inicial, la explicación de que no utilizan el argumento inicial es que los métodos no pueden interactuar con los atributos y métodos de la instancia. Estos métodos hacen referencia a que un método no modificará el estado de la instancia ni la clase
+Son aquellos que hacen referencia a los métodos e instancias de una clase, hacen el uso del decorador @staticmethod y la diferencia de este método es que no hace uso de ningún argumento inicial, la explicación de que no utilizan el argumento inicial es que los métodos no pueden interactuar con los atributos y métodos de la instancia. Estos métodos hacen referencia a que un método no modificará el estado de la instancia ni la clase
 
  
 ![image](https://user-images.githubusercontent.com/92802841/171765909-b96d5994-0e79-44ed-9f05-72fb6eb2ffbc.png)
 
 
 **1.4.	Métodos de Instancia**
-     Estos métodos son los más usados y normales en el estudio de métodos en Python, reciben de entrada de parámetro “self” como a más argumentos, que nos indica a la instancia que llama al método. Pueden acceder y por lo tanto modificar los atributos del objeto dado, se pueden acceder a otros métodos y dado que desde el objeto “self” se puede acceder a la clase con `self.class` que pueden modificar el estado de la clase.
+Estos métodos son los más usados y normales en el estudio de métodos en Python, reciben de entrada de parámetro “self” como a más argumentos, que nos indica a la instancia que llama al método. Pueden acceder y por lo tanto modificar los atributos del objeto dado, se pueden acceder a otros métodos y dado que desde el objeto “self” se puede acceder a la clase con `self.class` que pueden modificar el estado de la clase.
  
 ![image](https://user-images.githubusercontent.com/92802841/171766064-c386726d-3fd1-4e69-90e4-27ba823efaed.png)
 
 # **2.	Constructores en Python y su principal objetivo.**
 
-     Al constructor se tiene la abreviatura de “ctor” llamada así para crear a un objeto a partir de la clase creada anteriormente explicada y permite que esta clase se inicialice los atributos dados por el usuario, pero solo los objetos inmutables deben inicializarse con el constructor.
+Al constructor se tiene la abreviatura de “ctor” llamada así para crear a un objeto a partir de la clase creada anteriormente explicada y permite que esta clase se inicialice los atributos dados por el usuario, pero solo los objetos inmutables deben inicializarse con el constructor.
 
     La palabra clave para crear un constructor dentro de la clase se denomina como “__init__()”.Se usa principalmente para crear instancias de un objeto, su principal objetivo es asignar valores ya sean tipo string, int, double, etc (en idioma de Python), a los componentes de datos de una clase cuando se genera un objeto dentro de esta. Como primer argumento recibe la palabra “self” que nos permite acceder a los métodos de la clase.
 
-     Dentro del lenguaje de programación existe un manera para tener varios constructores en la misma clase con la palabra de __init__ , el ultimo sobrescribe todos los constructores anteriores.
-     La palabra antes mencionada que sirve para crear el constructor en la matera de Programación Orientada a Objetos, dentro de la clase es un método reservado en el lenguaje de programación Python.
+Dentro del lenguaje de programación existe un manera para tener varios constructores en la misma clase con la palabra de __init__ , el ultimo sobrescribe todos los constructores anteriores.
+La palabra antes mencionada que sirve para crear el constructor en la matera de Programación Orientada a Objetos, dentro de la clase es un método reservado en el lenguaje de programación Python.
 
 **2.1.	Ventajas de usar __init__**
 
@@ -77,8 +73,8 @@ Esta palabra utiliza los programadores para poder acceder a los métodos y atrib
 Este comando nos sirve para poder ver los gráficos tanto en la línea de código presentado, con un scrip o el interpretador automático de Python; en palabras más sencillas este comando sirve para mostrar todo lo que el programador desee que salga según su línea de código en Python
 
 # **3.	Objetos en Python**
-     Los objetos son datos agrupados en unidades, la relación entre los datos y las operaciones que pueden realizarse (obtienen sus variables y funciones de las clases); sirven para crear tu propio tipo de dato, es considerado uno de los principales bloques en el desarrollo dentro de este lenguaje de código.
-     Nos permite separar los distintos elementos de un programa, hacen uso tanto de los procedimientos y las variables al objeto. Antes de definir los objetos de una clase es importante definir sus atributos, para esto existen dos tipos de atributos llamados:
+Los objetos son datos agrupados en unidades, la relación entre los datos y las operaciones que pueden realizarse (obtienen sus variables y funciones de las clases); sirven para crear tu propio tipo de dato, es considerado uno de los principales bloques en el desarrollo dentro de este lenguaje de código.
+Nos permite separar los distintos elementos de un programa, hacen uso tanto de los procedimientos y las variables al objeto. Antes de definir los objetos de una clase es importante definir sus atributos, para esto existen dos tipos de atributos llamados:
 _*) Atributos de instancia. -_
 Pertenecen a la clase creada o al objeto, además tienen atributos exclusivos de cada instancia.
 _*) Atributos de clase. –_
