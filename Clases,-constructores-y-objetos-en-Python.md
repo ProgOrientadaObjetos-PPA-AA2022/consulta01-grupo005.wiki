@@ -1,12 +1,18 @@
 # **1.	CLASES EN PYTHON:**
 
-    >  Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.
+Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.
 
->      Hay que recalcar que se encuentra en uno de los más básicos para la creación de clases, se utiliza para crear una plantilla donde dentro de esta clase se creerán los objetos, definen sus características y a su vez es donde se encontrará la información que tendrá el objeto que se ha creado.
+>Es un tipo de dato establecido por el usuario, a la vez de crear las clases hay una estrecha relación con el establecimiento de objetos de ese mismo tipo de dato. Metiéndonos más en el tema de clases en el lenguaje de programación Python es considerado el primordial para programación orientado a objetos.
 
-> En una clase contiene datos y funcionalidades, cuando se define una clase se ingresa a su vez tipos de datos como: int, float,str (String), list (listas),tuple (colección de datos); que nos permite crear estructuras de datos más complejas a su vez de tal manera que sea más ordenado a la hora de hacer varios procesos en un mismo programa.
+Hay que recalcar que se encuentra en uno de los más básicos para la creación de clases, se utiliza para crear una plantilla donde dentro de esta clase se creerán los objetos, definen sus características y a su vez es donde se encontrará la información que tendrá el objeto que se ha creado.
 
-> Si se desea instanciar una clase no se hace el uso de “new” como normalmente se haría en otro lenguaje de Programación, sino que llamamos a la clase como si fuera un método, pasando argumentos que se definen en este lenguaje de la siguiente manera: __init__
+En una clase contiene datos y funcionalidades, cuando se define una clase se ingresa a su vez tipos de datos como: int, float,str (String), list (listas),tuple (colección de datos); que nos permite crear estructuras de datos más complejas a su vez de tal manera que sea más ordenado a la hora de hacer varios procesos en un mismo programa.
+
+Si se desea instanciar una clase no se hace el uso de “new” como normalmente se haría en otro lenguaje de Programación, sino que llamamos a la clase como si fuera un método, pasando argumentos que se definen en este lenguaje de la siguiente manera: __init__ Hay que recalcar que se encuentra en uno de los más básicos para la creación de clases, se utiliza para crear una plantilla donde dentro de esta clase se creerán los objetos, definen sus características y a su vez es donde se encontrará la información que tendrá el objeto que se ha creado.
+
+En una clase contiene datos y funcionalidades, cuando se define una clase se ingresa a su vez tipos de datos como: int, float,str (String), list (listas),tuple (colección de datos); que nos permite crear estructuras de datos más complejas a su vez de tal manera que sea más ordenado a la hora de hacer varios procesos en un mismo programa.
+
+Si se desea instanciar una clase no se hace el uso de “new” como normalmente se haría en otro lenguaje de Programación, sino que llamamos a la clase como si fuera un método, pasando argumentos que se definen en este lenguaje de la siguiente manera: __init__
 
 **1.1.	¿Cómo crear una clase en Python?**
 
@@ -102,7 +108,7 @@ Para acceder a atributos y métodos de un objeto se pone el nombre del objeto y 
 
 
 
-Bibliografía:
+**# Bibliografía:**
 -	Ragman,A.(s.f).Cómo funcionan las clases y objetos en Python.Programacin.net.https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
 -	Docs,MK.(2013-2022).Clases. Tutoría de Python.https://tutorial.recursospython.com/clases/
 -	Recursos.P.(2013-2022).Clases y orientación a objetos.Recursos Python.https://recursospython.com/guias-y-manuales/clases-y-orientacion-a-objetos/
